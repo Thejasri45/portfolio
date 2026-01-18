@@ -127,32 +127,6 @@ p {
     box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
 }
 
-a {
-    color: #4CAF50;
-    text-decoration: none;
-    font-weight: 600;
-    position: relative;
-    transition: color 0.3s ease;
-}
-
-a::after {
-    content: '';
-    position: absolute;
-    width: 0;
-    height: 2px;
-    bottom: -2px;
-    left: 0;
-    background: #4CAF50;
-    transition: width 0.3s ease;
-}
-
-a:hover {
-    color: #45a049;
-}
-
-a:hover::after {
-    width: 100%;
-}
 
 .contact-info {
     background: linear-gradient(135deg, #f8f9fa, #e9ecef);
@@ -263,4 +237,5 @@ section:nth-child(5) {
 
 section:nth-child(6) {
     animation-delay: 0.5s;
+
 }
